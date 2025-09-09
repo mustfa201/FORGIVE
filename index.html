@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Do You Trust Mustfa? ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: #333;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+    h2 {
+      margin-bottom: 1.5rem;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+    .yes:hover {
+      background: #e63950;
+    }
+    .no {
+      background: #ccc;
+      color: black;
+    }
+    .no:hover {
+      background: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2 id="question">Do you wanna trust Mustfa? ❤️</h2>
+    <div id="options">
+      <button class="yes" onclick="nextQuestion()">Yes</button>
+      <button class="no" onclick="wrongAnswer()">No</button>
+    </div>
+  </div>
+
+  <script>
+    const questions = [
+      "Do you wanna trust Mustfa? ❤️",
+      "But He is soo stupid and annoying....can u trust him?",
+      "Sooo you gonna forgive Mustfa!?",
+      "But u also wanna kill Mustfa? ",
+      "So do u Love Mustfa? ",
+      "So am i forgiven?",
+      "YAAAAYYYYYY SO WILL YOU MARRY ME?",
+      "Are you gonna send reels and lovey dovey msgs ?",
+      "Will I get babied ?",
+      "Sooooo a truce?",
+      "So Now ur my baby owl and u gonna bully me over n over ?",
+      "YOU ARE MINE.",
+      "so i am forgiven?"
+
+
+
+    ];
+
+    const wrongAnswers = [
+      "SU...TF DO U MEAN NO....PRESS YESS.",
+      "Just presss yessss cause u gonna trust meeeeeeee",
+      "But where is the deyalunessssss !!???",
+      "Ur Not Gonna kill me!!?? Press Yes...i want you to kill me",
+      "u pressed No cause yk Mustfa Loves you more!?? Don't u wanna prove that u love him more?",
+      "Wdym no...u have to forgive me and press yes",
+      "CHAPAIRRRRRR",
+      "U are gonna do that cause u gonna press yes ...MUHEHEHEHE",
+      "But u have to baby me ...cause u gonna press Yes",
+      "TRUCE TRUCE TRUCE TRUCE TRUCE TRUCE ",
+      "No bullying!!??? HELL NAHHH UNACCEPTABLE",
+      "You're mine....and just mineeeeee",
+      "forgive me naaaaaaaaaaa"
+
+
+
+
+
+
+    ];
+
+    let current = 0;
+
+    function nextQuestion() {
+      current++;
+      if (current < questions.length) {
+        document.getElementById("question").innerText = questions[current];
+      } else {
+        document.querySelector(".card").innerHTML = "<h2>Yayyyyyy I LOVE YOU SOO SOO MUCHHHHH</h2>";
+      }
+    }
+
+    function wrongAnswer() {
+      alert(wrongAnswers[current]);
+    }
+  </script>
+</body>
+</html>
